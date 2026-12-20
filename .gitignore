@@ -1,0 +1,29 @@
+# Build output
+build/
+bin/
+*.exe
+*.bin
+*.out
+
+# Debug symbols
+*.pdb
+*.dSYM/
+*.ilk
+
+# Object files and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
